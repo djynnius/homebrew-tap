@@ -1,27 +1,27 @@
 class Rocinante < Formula
   desc "Terminal coding agent for local models with MCP, LSP, and subagents"
   homepage "https://github.com/djynnius/rocinante"
-  version "1.6.1"
+  version "1.6.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/djynnius/rocinante/releases/download/v1.6.1/rocinante-aarch64-apple-darwin.tar.gz"
-      sha256 "79c9bf7654936d4dca8aa06eae44441167536e7a3c3855e6fa2cb15625520a90"
+      url "https://github.com/djynnius/rocinante/releases/download/v1.6.2/rocinante-aarch64-apple-darwin.tar.gz"
+      sha256 "92ef967243bcc06c97f67f04b325327daba2a4f0b18864c75aa865bdb376a214"
     end
     on_intel do
-      url "https://github.com/djynnius/rocinante/releases/download/v1.6.1/rocinante-x86_64-apple-darwin.tar.gz"
-      sha256 "dae1e558be4815ba7a5a873b44b7c936993c8973c9017f49a63dadefc3314610"
+      url "https://github.com/djynnius/rocinante/releases/download/v1.6.2/rocinante-x86_64-apple-darwin.tar.gz"
+      sha256 "ffc548eece706757b88e807c5e0fe315a5e779fba61cf00a576d30b8889766db"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/djynnius/rocinante/releases/download/v1.6.1/rocinante-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "cd48f55e8363d9a29b3526bfdac7c7b7f519c12770a49053d8a22846662fb9db"
+      url "https://github.com/djynnius/rocinante/releases/download/v1.6.2/rocinante-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1b387b944e803a4f93043dfab97b35ea99d798189ac06b8d28a4e2a0f263bc8d"
     end
     on_intel do
-      url "https://github.com/djynnius/rocinante/releases/download/v1.6.1/rocinante-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "32bcbd0e280cc0aa772254f1265abc427f4077d22915a67f23191c66632da625"
+      url "https://github.com/djynnius/rocinante/releases/download/v1.6.2/rocinante-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "e38cb05d31bc42fa5f2a2ab8ce1db0ebbd0976538678c9678690c224bc654526"
     end
   end
 
